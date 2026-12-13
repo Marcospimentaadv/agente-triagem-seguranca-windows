@@ -1,0 +1,44 @@
+EXEMPLO FICTICIO - dados inventados apenas para demonstrar o formato do relatorio.
+
+Relatorio de triagem - 01/01/2026 10:00:00 - PC-EXEMPLO
+
+==================== ETAPA 1 - STATUS DO DEFENDER ====================
+AMRunningMode                 : Normal
+AMServiceEnabled              : True
+AntivirusEnabled              : True
+RealTimeProtectionEnabled     : True
+BehaviorMonitorEnabled        : True
+AntivirusSignatureVersion     : 1.400.0.0
+AntivirusSignatureLastUpdated : 01/01/2026 08:00:00
+QuickScanEndTime              : 01/01/2026 09:45:00
+
+==================== AMEACAS DETECTADAS PELO DEFENDER (Get-MpThreatDetection) ====================
+Nenhuma deteccao registrada.
+
+==================== ETAPA 2 - PROCESSOS SEM ASSINATURA VALIDA OU EM PASTAS DE USUARIO/TEMP ====================
+PID        : 4321
+Nome       : ferramenta.exe
+Caminho    : C:\Users\usuario\AppData\Local\Ferramenta\ferramenta.exe
+Assinatura : NotSigned
+Emissor    :
+PastaRisco : True
+PaiPID     : 1234
+Linha      : "C:\Users\usuario\AppData\Local\Ferramenta\ferramenta.exe" --background
+
+==================== INICIALIZACAO AUTOMATICA (Win32_StartupCommand) ====================
+Name     : Ferramenta
+Command  : "C:\Users\usuario\AppData\Local\Ferramenta\ferramenta.exe" --background
+Location : HKU\...\Run
+User     : PC-EXEMPLO\usuario
+
+==================== TAREFAS AGENDADAS FORA DE \Microsoft\ (registradas nos ultimos 30 dias ou sem data) ====================
+Nenhuma tarefa recente fora do padrao.
+
+==================== ETAPA 3 - CONEXOES TCP ESTABELECIDAS DOS PROCESSOS SUSPEITOS ====================
+PID  Processo   Local              Remoto
+---  --------   -----              ------
+4321 ferramenta 192.168.0.10:50123 203.0.113.25:443
+
+==================== HASH SHA-256 DOS BINARIOS SUSPEITOS ====================
+Hash : 0000000000000000000000000000000000000000000000000000000000000000
+Path : C:\Users\usuario\AppData\Local\Ferramenta\ferramenta.exe
